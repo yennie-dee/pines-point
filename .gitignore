@@ -23,3 +23,14 @@ dist-ssr
 *.sln
 *.sw?
 
+
+# Local release files
+/.wrangler/
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+*.pem
+*.key
+*.tsbuildinfo

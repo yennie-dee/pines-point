@@ -5,7 +5,8 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "deploy": "node scripts/release-sync.mjs && wrangler pages deploy dist --project-name=pines-point"
   },
   "dependencies": {
     "react": "^18.2.0",
